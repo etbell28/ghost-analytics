@@ -1,6 +1,6 @@
 {
-  "report_date": "2026-12-04",
-  "generated_at": "2026-12-04T21:22:57.355418-05:00",
+  "report_date": "2026-12-05",
+  "generated_at": "2026-12-05T02:25:27.939215-05:00",
   "product": "BarrelIQ",
   "input_payload": "/home/runner/work/ghost-analytics/ghost-analytics/outputs/live_mlb_payload.json",
   "status": "framework_ready",
